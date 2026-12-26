@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales Performance Dashboard - Sample Superstore</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>Sales Performance Dashboard</h1>
+        <p class="subtitle">Sample Superstore Dataset — Interactive Sales &amp; Profit Analytics</p>
+      </div>
+      <div class="header-meta" id="recordCount">Showing 0 records</div>
+    </header>
+
+    <!-- Filters -->
+    <section class="filters-bar" aria-label="Filters">
+      <div class="filter-group">
+        <label for="filterYear">Year</label>
+        <select id="filterYear"></select>
+      </div>
+      <div class="filter-group">
+        <label for="filterRegion">Region</label>
+        <select id="filterRegion"></select>
+      </div>
+      <div class="filter-group">
+        <label for="filterCategory">Category</label>
+        <select id="filterCategory"></select>
+      </div>
+      <div class="filter-group">
+        <label for="filterSegment">Segment</label>
+        <select id="filterSegment"></select>
+      </div>
+      <div class="filter-actions">
+        <button id="resetBtn" type="button">Reset Filters</button>
+      </div>
+    </section>
+
+    <!-- 5 KPI Cards -->
+    <section class="kpi-grid" aria-label="Key Performance Indicators">
+      <div class="kpi-card">
+        <span class="kpi-label">Total Sales</span>
+        <strong class="kpi-value" id="kpiSales">$0</strong>
+        <span class="kpi-note">Total revenue</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Total Profit</span>
+        <strong class="kpi-value" id="kpiProfit">$0</strong>
+        <span class="kpi-note" id="kpiMargin">Profit Margin: 0.0%</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Total Orders</span>
+        <strong class="kpi-value" id="kpiOrders">0</strong>
+        <span class="kpi-note">Unique orders</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Total Quantity</span>
+        <strong class="kpi-value" id="kpiQuantity">0</strong>
+        <span class="kpi-note">Units sold</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Total Customers</span>
+        <strong class="kpi-value" id="kpiCustomers">0</strong>
+        <span class="kpi-note">Active customers</span>
+      </div>
+    </section>
+
+    <!-- 5 Charts -->
+    <section class="charts-layout">
+      <article class="card card-wide">
+        <div class="card-header">
+          <h2>Monthly Sales Trend</h2>
+          <span class="card-subtitle" id="trendSubtitle">All Months</span>
+        </div>
+        <div class="chart-wrap">
+          <svg id="monthlyTrendChart" viewBox="0 0 920 260" role="img" aria-label="Monthly Sales Trend"></svg>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2>Region-wise Sales</h2>
+          <span class="card-subtitle">Revenue by Region</span>
+        </div>
+        <div class="chart-wrap">
+          <svg id="regionChart" viewBox="0 0 460 260" role="img" aria-label="Region-wise Sales"></svg>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2>Category-wise Sales</h2>
+          <span class="card-subtitle">Revenue by Category</span>
+        </div>
+        <div class="chart-wrap">
+          <svg id="categoryChart" viewBox="0 0 460 260" role="img" aria-label="Category-wise Sales"></svg>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2>Top 10 Products</h2>
+          <span class="card-subtitle">Highest Selling Products</span>
+        </div>
+        <div id="topProductsChart" class="top-list"></div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2>Segment-wise Sales</h2>
+          <span class="card-subtitle">Share by Customer Segment</span>
+        </div>
+        <div id="segmentChart" class="donut-layout"></div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span>Dataset: <code>Dataset/superstore_cleaned.csv</code></span>
+      <span>Sample Superstore Sales Performance Project</span>
+    </footer>
+  </div>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+  <script src="dashboard_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

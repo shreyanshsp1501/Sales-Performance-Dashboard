@@ -1,0 +1,22 @@
+-- ============================================================================
+-- Power BI DAX Measures for Sample Superstore Sales Performance Report
+-- Table name (if importing Dataset/superstore_cleaned.csv): superstore_cleaned
+-- ============================================================================
+
+Total Sales =
+SUM( superstore_cleaned[Sales] )
+
+Total Profit =
+SUM( superstore_cleaned[Profit] )
+
+Profit Margin % =
+DIVIDE( [Total Profit], [Total Sales], 0 )
+
+Total Orders =
+DISTINCTCOUNT( superstore_cleaned[Order ID] )
+
+Total Quantity =
+SUM( superstore_cleaned[Quantity] )
+
+Total Customers =
+DISTINCTCOUNT( superstore_cleaned[Customer ID] )
