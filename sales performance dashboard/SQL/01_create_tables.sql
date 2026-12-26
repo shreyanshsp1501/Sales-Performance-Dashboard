@@ -2,7 +2,6 @@
 -- 01_create_tables.sql
 -- Oracle SQL DDL for Sample Superstore Relational Tables + Staging Table
 -- ============================================================================
-
 -- 1. Staging table matching Dataset/superstore_cleaned.csv
 CREATE TABLE stg_superstore (
     row_id           NUMBER(10),
