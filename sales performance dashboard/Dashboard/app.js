@@ -7,6 +7,7 @@
   const filterSegment = document.getElementById("filterSegment");
   const resetBtn = document.getElementById("resetBtn");
   const tooltip = document.getElementById("tooltip");
+ 
   function fmtCurrency(val) {
     return "$" + Number(val).toLocaleString("en-US", {
       minimumFractionDigits: 2,
