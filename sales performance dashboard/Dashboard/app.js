@@ -1,5 +1,3 @@
-// Interactive Sales Performance Dashboard (uses window.SUPERSTORE_DATA from dashboard_data.js)
-
 (function () {
   const data = window.SUPERSTORE_DATA || [];
   const BLUE_PALETTE = ["#1d4ed8", "#3b82f6", "#93c5fd", "#60a5fa"];
