@@ -2,6 +2,7 @@
 -- 02_sales_queries_and_views.sql
 -- Oracle SQL Queries (JOIN, GROUP BY, Aggregates) and Reporting Views
 -- ============================================================================
+
 -- 1. Overall KPIs
 SELECT
     COUNT(DISTINCT order_id)    AS total_orders,
