@@ -2,7 +2,8 @@
   const data = window.SUPERSTORE_DATA || [];
   const BLUE_PALETTE = ["#1d4ed8", "#3b82f6", "#93c5fd", "#60a5fa"];
   const filterYear = document.getElementById("filterYear");
-  const filterRegion = document.getElementById("filterRegion");
+
+ const filterRegion = document.getElementById("filterRegion");
   const filterCategory = document.getElementById("filterCategory");
   const filterSegment = document.getElementById("filterSegment");
   const resetBtn = document.getElementById("resetBtn");
